@@ -729,6 +729,7 @@
     "gui.SearchPanelDeviceComponent.pill_detecting": "Определяем…",
     "gui.SearchPanelDeviceComponent.pill_disconnected": "{gender, select, f {Отключена} n {Отключено} other {Отключён}}",
     "gui.SearchPanelDeviceComponent.hint_disconnected": "Подключите кабель снова — Robbo Scratch сам найдёт устройство.",
+    "gui.SearchPanelDeviceComponent.hint_lost_in_motion": "Отключился во время движения: возможно, USB не хватает питания. Подключите прямо к компьютеру, без хаба, или уменьшите скорость моторов.",
     "gui.SearchPanelDeviceComponent.pill_reconnecting": "Переподключаем…",
     "gui.SearchPanelDeviceComponent.pill_needs_update": "Нужна новая прошивка",
     "gui.SearchPanelDeviceComponent.pill_no_answer": "Не отвечает",

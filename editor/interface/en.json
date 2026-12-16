@@ -729,6 +729,7 @@
     "gui.SearchPanelDeviceComponent.pill_detecting": "Detecting…",
     "gui.SearchPanelDeviceComponent.pill_disconnected": "{gender, select, f {Disconnected} n {Disconnected} other {Disconnected}}",
     "gui.SearchPanelDeviceComponent.hint_disconnected": "Plug the cable back in: Robbo Scratch will find the device by itself.",
+    "gui.SearchPanelDeviceComponent.hint_lost_in_motion": "The device disconnected while moving: USB may not give enough power. Plug it straight into the computer, without a hub, or lower the motor speed.",
     "gui.SearchPanelDeviceComponent.pill_reconnecting": "Reconnecting…",
     "gui.SearchPanelDeviceComponent.pill_needs_update": "New firmware needed",
     "gui.SearchPanelDeviceComponent.pill_no_answer": "Not answering",
