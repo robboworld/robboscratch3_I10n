@@ -558,6 +558,7 @@
     "gui.FirmwareFlasherFlashingStatusComponent.flashing_status": "Registro de grabación de firmware",
     "gui.RobboGui.ArduinoPalette.arduino": "Arduino",
     "gui.RobboGui.LaboratoryPalette.analog": "Analógico",
+    "gui.RobboGui.LaboratoryPalette.history": "Últimos 10 s",
     "gui.RobboGui.LaboratoryPalette.button": "Botón",
     "gui.RobboGui.LaboratoryPalette.digital": "Digital",
     "gui.RobboGui.LaboratoryPalette.laboratory": "Laboratorio",

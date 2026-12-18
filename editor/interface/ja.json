@@ -557,6 +557,7 @@
     "gui.FirmwareFlasherFlashingStatusComponent.flashing_status": "ファームウェア書き込みログ",
     "gui.RobboGui.ArduinoPalette.arduino": "アルドゥイーノ",
     "gui.RobboGui.LaboratoryPalette.analog": "アナログ",
+    "gui.RobboGui.LaboratoryPalette.history": "直近10秒",
     "gui.RobboGui.LaboratoryPalette.button": "ボタン",
     "gui.RobboGui.LaboratoryPalette.digital": "デジタル",
     "gui.RobboGui.LaboratoryPalette.laboratory": "ラボ",

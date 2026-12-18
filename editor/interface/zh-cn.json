@@ -557,6 +557,7 @@
     "gui.FirmwareFlasherFlashingStatusComponent.flashing_status": "固件烧录日志",
     "gui.RobboGui.ArduinoPalette.arduino": "Arduino",
     "gui.RobboGui.LaboratoryPalette.analog": "模拟",
+    "gui.RobboGui.LaboratoryPalette.history": "最近 10 秒",
     "gui.RobboGui.LaboratoryPalette.button": "按钮",
     "gui.RobboGui.LaboratoryPalette.digital": "数字",
     "gui.RobboGui.LaboratoryPalette.laboratory": "实验室",

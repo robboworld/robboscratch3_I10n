@@ -558,6 +558,7 @@
     "gui.FirmwareFlasherFlashingStatusComponent.flashing_status": "Protokoll der Firmware-Installation",
     "gui.RobboGui.ArduinoPalette.arduino": "Arduino",
     "gui.RobboGui.LaboratoryPalette.analog": "Analog",
+    "gui.RobboGui.LaboratoryPalette.history": "Letzte 10 s",
     "gui.RobboGui.LaboratoryPalette.button": "Taste",
     "gui.RobboGui.LaboratoryPalette.digital": "Digital",
     "gui.RobboGui.LaboratoryPalette.laboratory": "Labor",

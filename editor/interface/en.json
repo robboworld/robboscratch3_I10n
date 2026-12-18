@@ -597,6 +597,7 @@
     "gui.RobboGui.RobotPalette.path_right": "Path right",
     "gui.RobboGui.RobotPalette.start_button_pushed": "Start button pushed",
     "gui.RobboGui.RobotPalette.robot": "Robot",
+    "gui.RobboGui.LaboratoryPalette.history": "Last 10 s",
     "gui.RobboGui.LaboratoryPalette.button": "Button",
     "gui.RobboGui.LaboratoryPalette.light": "Light",
     "gui.RobboGui.LaboratoryPalette.sound": "Sound",

@@ -557,6 +557,7 @@
     "gui.FirmwareFlasherFlashingStatusComponent.flashing_status": "Firmware-asennuksen loki",
     "gui.RobboGui.ArduinoPalette.arduino": "Arduino",
     "gui.RobboGui.LaboratoryPalette.analog": "Analog",
+    "gui.RobboGui.LaboratoryPalette.history": "Viimeiset 10 s",
     "gui.RobboGui.LaboratoryPalette.button": "Painike",
     "gui.RobboGui.LaboratoryPalette.digital": "Digitaalinen",
     "gui.RobboGui.LaboratoryPalette.laboratory": "Laboratorio",
